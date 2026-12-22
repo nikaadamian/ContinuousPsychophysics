@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Participant Information – Continuous Feature Tracking Across the Visual Field </title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+:root {
+  --ljmu-blue: #00205B;
+  --ljmu-green: #2CD5C4;
+  --ljmu-light-blue: #DBE2E9;
+  --ljmu-steel: #333333;
+  --border-soft: #dcdcdc;
+}
+
+body {
+  margin: 0;
+  font-family: "Roboto", Arial, sans-serif;
+  line-height: 1.65;
+  background: #ffffff;
+  color: var(--ljmu-steel);
+}
+
+header.pis-header {header.p: flex-start;
+  justify-content: space-between;
+  gap: 1.5rem;
+  background: var(--ljmu-blue);
+  color: white;
+  padding: 2.5rem 1.5rem;
+}
+
+.pis-logo {
+	display: flex;
+  max-width: 140px;
+  height: auto;
+  flex-shrink: 0;
+  margin-left: auto;
+}
+
+.pis-header-text h2 {
+  margin: 0 0 0.4rem 0;
+  font-family: "Roboto Condensed", Arial, sans-serif;
+  font-size: 1.8rem;
+}
+
+.pis-header-text h3 {
+  margin: 0;
+  font-weight: 400;
+  font-size: 1.1rem;
+}
+
+/* Mobile layout */
+@media (max-width: 640px) {
+  header.pis-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .pis-logo {
+    max-width: 160px;
+    margin-bottom: 1rem;
+	margin-left: auto;
+	margin-right: auto;
+  }
+}
+  display: flex;
+
+
+header h1 {
+  margin: 0 0 0.75rem 0;
+  font-family: "Roboto Condensed", Arial, sans-serif;
+  font-size: 2rem;
+}
+
+header p {
+  margin: 0.25rem 0;
+}
+
+main {
+  max-width: 920px;
+  margin: 2.5rem auto;
+  padding: 0 1.5rem 3rem;
+}
+
+details {
+  border: 1px solid var(--border-soft);
+  border-radius: 6px;
+  margin-bottom: 1.1rem;
+  background: #ffffff;
+}
+
+summary {
+  cursor: pointer;
+  padding: 1.1rem 1.5rem;
+  font-weight: 600;
+  font-family: "Roboto Condensed", Arial, sans-serif;
+  color: var(--ljmu-blue);
+  list-style: none;
+}
+
+summary::-webkit-details-marker {
+  display: none;
+}
+
+summary::after {
+  content: "▾";
+  float: right;
+  color: var(--ljmu-green);
+  transition: transform 0.2s ease;
+}
+
+details[open] summary::after {
+  transform: rotate(180deg);
+}
+
+.section-content {
+  padding: 0.25rem 1.5rem 1.4rem;
+  border-top: 1px solid var(--border-soft);
+}
+
+ul {
+  padding-left: 1.25rem;
+}
+
+li {
+  margin: 0.45rem 0;
+}
+
+footer {
+  margin-top: 3.5rem;
+  padding-top: 1.5rem;
+  border-top: 2px solid var(--ljmu-light-blue);
+  font-size: 0.95rem;
+}
+
+
+
+/* Base image behavior: inline-capable */
+.section-content img {
+  display: inline-block;
+  max-width: 100%;
+  height: auto;
+  vertical-align: middle;
+}
+
+/* Align the *group* via Quill paragraph alignment */
+.ql-align-center {
+  text-align: center;
+}
+
+.ql-align-right {
+  text-align: right;
+}
+
+.ql-align-left {
+  text-align: left;
+}
+
+
+
+
+/* =======================
+   Print styles
+   ======================= */
+@media print {
+
+  body {
+    background: white;
+    color: black;
+  }
+
+  /* Keep branded header, but don't let it orphan */
+  header.pis-header {
+    page-break-after: avoid;
+    margin-bottom: 1.5rem;
+  }
+
+  .pis-logo {
+    max-width: 120px;
+  }
+
+  /* EXPAND ALL DETAILS (JS handles open state) */
+  details {
+    border: none;
+    break-inside: auto;
+    page-break-inside: auto;
+    font-size: 0.9rem;
+  }
+
+  /* SUMMARIES = SAFE BREAK LOCATIONS */
+  summary {
+    cursor: default;
+    break-after: avoid;
+    page-break-after: avoid;
+  }
+
+  /* Browser MAY break before summaries if needed */
+  details:not(:first-of-type) > summary {
+    break-before: auto;
+    page-break-before: auto;
+  }
+
+  /* Hide UI affordances */
+  summary::after {
+    display: none;
+  }
+
+  footer {
+    page-break-before: avoid;
+    margin-top: 2rem;
+  }
+
+  a {
+    color: black;
+    text-decoration: underline;
+  }
+  
+  
+.section-content img {
+    page-break-inside: avoid;
+  }
+
+  
+}
+
+
+</style>
+</head>
+
+<body>
+
+
+<header class="pis-header">
+  <img
+    class="pis-logo"
+    src="https://www.ljmu.ac.uk/-/media/ljmu/logos/ljmulogowhite.png"
+    alt="Liverpool John Moores University logo"
+  />
+
+  <div class="pis-header-text">
+    <h2>Continuous Feature Tracking Across the Visual Field </h2>
+    <h3>Participant Information</h3>
+    <p><strong>Research Ethics Committee Reference:</strong> 261222LJMUREC967</p>
+  </div>
+</header>
+
+<main>
+
+
+<details id="section-75ba9888-0ad3-4df3-86c4-a5d2224ce462" open>
+  <summary>Introduction</summary>
+  <div class="section-content">
+    <p style="text-align:center"> </p><p style="text-align:center"><strong>Continuous Feature Tracking Across the Visual Field</strong> </p><p style="text-align:center"> </p><p style="text-align:center"><strong>Participant Information Sheet </strong> </p><p style="text-align:center"> </p><p>You are being invited to take part in a research project. Before you decide, it is important for you to understand why the project is being done and what it will involve. Please take time to read the following information carefully and discuss it with others if you wish. Ask us if there is anything that is not clear or if you would like more information. Take time to decide whether you wish to take part.  </p>
+  </div>
+</details>
+<details id="section-f0127693-53ca-4d89-915f-13dbafb3ccf4">
+  <summary>Why is the project being conducted?</summary>
+  <div class="section-content">
+    <p>This project investigates how people keep track of changing visual information across several objects at once, when those objects are away from where they are looking (in peripheral vision). Everyday tasks such as driving or crossing a busy street depend on this ability. We are specifically examining how well people can follow changes in the orientation of a group of striped patterns, and how this depends on how far the patterns are from the centre of gaze.  </p>
+  </div>
+</details>
+<details id="section-00105f6e-d661-417a-9b3f-69c24de2fbc6">
+  <summary>Why have I been invited to take part?</summary>
+  <div class="section-content">
+    <p>You have been identified as a potential participant because you responded to a recruitment email, poster or social media advert. You should only take part if the following conditions apply to you: </p><p>• 18 years of age or older • Have normal vision, or vision corrected with contact lenses </p>
+  </div>
+</details>
+<details id="section-fe2cd5a4-d5ed-4647-a5ae-285b7402f537">
+  <summary>You should not take part if</summary>
+  <div class="section-content">
+    <p>These criteria are intended to ensure that we can record your eye position accurately. We aim to recruit 20 participants for this study.  </p>
+  </div>
+</details>
+<details id="section-ddca2aa0-ae24-4817-b4ab-9ba4fe47b242">
+  <summary>Do I have to take part?</summary>
+  <div class="section-content">
+    <p> </p><p>No – it’s up to you. You can ask questions about the project before deciding whether to take part. If you do not want to take part that is OK. If you wish to take part, we will ask you to sign a consent form and will give you a copy. Please consider retaining a copy of the record of consent for your future reference. You can stop being part of the project at any time, without giving a reason. You may withdraw from the project by informing the researcher, who will be present throughout the experiment, they will then end the session immediately, and your data will not be used. Withdrawing your data after the experimental session is not possible as data is anonymised and it is impossible to link it back to you.  </p><p>  </p>
+  </div>
+</details>
+<details id="section-c70db84f-633b-4121-888e-41907a76a9c0">
+  <summary>What will happen to me if I take part?</summary>
+  <div class="section-content">
+    <p>If you choose to take part, we will invite you to the lab at LJMU and talk you through the experimental procedure and answer any of your questions before starting the experiment. We will ask you to sign a consent form and will give you a copy. We will ask for your age, gender and handedness. You will sit in front of a computer screen with your head resting on a chin rest. An eye-tracking camera will monitor your eye position during the task. This camera only records the position of your pupil to ensure you are looking at the centre of the screen as instructed – it does not record your face or facial features. We will first calibrate the eye tracker by asking you to look at a series of dots on the screen. In the task, you will see a ring of eight striped patterns around a dot in the centre of the screen. The patterns rotate, changing direction from time to time. Your task is to keep looking at the central dot throughout, and to use a joystick to continuously follow the average orientation of the patterns. If your eyes move away from the central dot, the trial will stop and be repeated later. You will first complete a few short practice trials, and then 30 trials of 30 seconds each. The entire session will take approximately 50 minutes. </p><p> </p>
+  </div>
+</details>
+<details id="section-2f7e1e6f-ff38-42fd-8bf6-752f77c17697">
+  <summary>Are there any possible disadvantages or risks in taking part?</summary>
+  <div class="section-content">
+    <p>Taking part in the project is not anticipated to cause you any disadvantages or discomfort. The potential physical and/or psychological harm or distress will be the same as any experienced in everyday life. Some people may find it tiring to keep looking at a fixed point and to concentrate on the task. If participation in this project has negative effects on you, please seek help and advice from support services such as: </p><li><p>Mind (<u>https://www.mind.org.uk/need-urgent-help/using-this-tool/</u>); </p></li><li><p>Anxiety UK (<u>https://www.anxietyuk.org.uk/get-help/tauk-to-us/)</u>;  </p></li><p> </p><p> </p>
+  </div>
+</details>
+<details id="section-891a89e2-efe5-46b4-b9bc-3eb75490f548">
+  <summary>Are there any benefits in taking part?</summary>
+  <div class="section-content">
+    <p>There will be no direct or personal benefit to you from taking part. Eligible LJMU students will receive 3 SONA points for participation. Participants who withdraw before completing the experiment will still receive the participation credits. It is hoped that this project will contribute to our understanding of visual perception.  </p><p> </p>
+  </div>
+</details>
+<details id="section-a91e8da0-f9a1-473b-acc4-261dff9b04e5">
+  <summary>What personal data will be collected and what will happen to this?</summary>
+  <div class="section-content">
+    <p>The information you give us, or that we collect from you, from which you can be identified (e.g. from identifiers such as your name, date of birth, audio recording etc.), is known as <strong>personal data. </strong>Taking part in this project will involve the collection/use of your personal data. We will keep all information about you safe and secure. The investigator team will have access to some or all of your personal data. You can object to our processing of your data and you have the right to ask us to access, remove, change or delete data we hold about you for the purposes of the study. We might not always be able to do this if it means we cannot use your data to do the project. If so, we will tell you why we cannot do this. The personal data collected will include: </p><li><p>A record of consent (which will include your name) </p></li><li><p>Project data. We will use a code/pseudonym so that you cannot be directly identified from the data.  </p></li><p>Identifiable project data will be stored securely for the duration of the project – unless there is no need for the data to be identifiable, at which point it will be made anonymous. Other data (including consent forms) or project data that needs to be identifiable, will be stored securely at LJMU for three years after publication or public release of the work.<em> </em> </p><p> </p><p><strong>Open data.</strong> After the project, anonymised project data (your joystick responses, eye-position recordings, age, gender and handedness, linked only to a participant number) will be deposited in Zenodo, an online research data repository, and made openly available. Your name and the link between your name and your participant number will not be included. Access will be open: anyone may view and download the data, for research, teaching or any other purpose, under a CC BY 4.0 licence. The data will remain on Zenodo indefinitely.  </p><p> </p><p> </p>
+  </div>
+</details>
+<details id="section-31f0575f-0dc7-4ddb-a5b5-2a60dbadd7fd">
+  <summary>Will the project be published? Could I be identified from any publications or other outputs?</summary>
+  <div class="section-content">
+    <p>The findings from the project will be written up in several academic publications. We will write our reports in a way that no-one can work out that you took part in the project.  </p><p> </p>
+  </div>
+</details>
+<details id="section-4a764381-7194-4b2b-8c0f-69c8e93d1eb5">
+  <summary>Data Protection</summary>
+  <div class="section-content">
+    <p>Liverpool John Moores University is the data controller with respect to your personal data and as such will determine how your personal data is used in the project. The University will process your personal data for the purpose of the project outlined above. Research/evaluation is a task that is performed in the public interest. Further information about your rights with respect to your personal data is available from the LJMU <u>Privacy Notice for Research Participants</u> (https://www.ljmu.ac.uk/legal/privacy-notice-and-cookies/external-stakeholders-privacy-policy/research-participants-privacy-notice). The LJMU Data Protection Officer can be contacted via email: <u>DPO@ljmu.ac.uk</u><u>.</u> </p><p> </p>
+  </div>
+</details>
+<details id="section-5d992ddf-50f3-439d-9eb7-a9b73780ff5b">
+  <summary>Who has reviewed this project?</summary>
+  <div class="section-content">
+    <p>This Project has received a favourable ethics opinion from an LJMU Research Ethics Committee. Research Ethics Committee Reference Number: 261222LJMUREC967 </p><p> </p>
+  </div>
+</details>
+<details id="section-8c26d461-3197-4b5e-9d19-0143a32de2a5">
+  <summary>Who do I contact if I have a concern about the project or I wish to complain?</summary>
+  <div class="section-content">
+    <p>If you have a concern about any aspect of this project, please contact Dr Nika Adamian and we will do our best to answer your query.  You should expect a reply within 10 working days.  If you remain unhappy or wish to make a formal complaint, please contact the Chair of the Research Ethics Committee at Liverpool John Moores University who will seek to resolve the matter as soon as possible: </p><p>Chair, Liverpool John Moores University Research Ethics Committee; Email: <u>FullReviewUREC@ljmu.ac.uk</u>; Tel: 0151 231 2121; Research Innovation Services, Liverpool John Moores University, Exchange Station, Liverpool L2 2QP  </p>
+  </div>
+</details>
+<details id="section-bc10edaf-6b28-4d8d-9d2b-bb08bd7c9b71">
+  <summary>Payments, reimbursements of expenses or any other benefit or incentive for taking part</summary>
+  <div class="section-content">
+    <p>Eligible students will receive 3 SONA points for taking part. Your contact details will not be recorded with the project data collected from you. </p><p> </p>
+  </div>
+</details>
+<details id="section-69178f96-3138-4b69-8833-6569088e16b7">
+  <summary>Further information and contact details</summary>
+  <div class="section-content">
+    <p>If you would like to discuss the research with someone beforehand (or if you have questions afterwards), please contact:  </p><p>Principal Investigator: <em>Dr Nika Adamian</em> (LJMU staff member) </p><p>LJMU Email address: <em>n.adamian@ljmu.ac.uk</em> </p><p>LJMU School/faculty: <em>School of Psychology</em> </p><p>LJMU Central telephone number: 0151 231 2121 </p><p> </p><p> </p>
+  </div>
+</details>
+
+<footer>
+  <p>
+    Participant Information Version 1 ·
+    Date: 22/12/2026 ·
+    Liverpool John Moores University
+  </p>
+  <p><strong>Research Ethics Committee Reference:</strong> 261222LJMUREC967</p>
+</footer>
+
+</main>
+
+
+<script>
+(function () {
+  const details = Array.from(document.querySelectorAll("details"));
+  let previouslyClosed = [];
+
+  window.addEventListener("beforeprint", () => {
+    previouslyClosed = [];
+    details.forEach(d => {
+      if (!d.open) {
+        previouslyClosed.push(d);
+        d.open = true;
+      }
+    });
+  });
+
+  window.addEventListener("afterprint", () => {
+    previouslyClosed.forEach(d => d.open = false);
+  });
+})();
+</script>
+
+
+<script>
+(function () {
+  function openTargetFromHash() {
+    const id = location.hash.slice(1);
+    if (!id) return;
+
+    const el = document.getElementById(id);
+    if (el && el.tagName === "DETAILS") {
+      el.open = true;
+      el.scrollIntoView({ block: "start" });
+    }
+  }
+
+  window.addEventListener("DOMContentLoaded", openTargetFromHash);
+  window.addEventListener("hashchange", openTargetFromHash);
+})();
+</script>
+
+
+
+</body>
+</html>
